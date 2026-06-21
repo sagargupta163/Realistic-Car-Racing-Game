@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TurboRush | Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">Use A/D or Arrow keys to move. Avoid cars, collect coins.</div>
+  <div class="nav">
+    <div class="nav-inner">
+      <div class="logo">TurboRush</div>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="garage.html">Garage</a>
+        <a href="leaderboard.html">Leaderboard</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="nav-spacer"></div>
+      <button class="icon-btn" id="startBtn">Start Race</button>
+    </div>
+  </div>
+
+  <main class="container section">
+    <div class="game-shell">
+      <div class="game-top">
+        <div>
+          <h1 class="page-title" style="margin:0;font-size:32px">Midnight Circuit</h1>
+          <p class="small" style="margin:6px 0 0">Race through traffic, collect coins, and set your best score.</p>
+        </div>
+        <div class="scorebox">
+          <div class="score-pill">Score: <span id="score">0</span></div>
+          <div class="score-pill">Speed: <span id="speed">4</span></div>
+          <div class="score-pill">Best: <span id="best">0</span></div>
+        </div>
+      </div>
+
+      <div class="gameArea" id="gameArea">
+        <div class="road"></div>
+        <div class="lane-line l1"></div>
+        <div class="lane-line l2"></div>
+        <div class="lane-line l3"></div>
+        <div class="lane-line l4"></div>
+        <div class="lane-line l5"></div>
+        <div class="playerCar" id="playerCar">🏎️</div>
+        <div class="overlay show" id="overlay">
+          <div class="overlay-card">
+            <h2>Ready?</h2>
+            <p>Press Start Race to begin. Dodge enemy cars and collect coins to increase your score.</p>
+            <button class="btn primary" id="restartBtn">Restart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">Playable racing demo page.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
